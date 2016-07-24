@@ -1,0 +1,1 @@
+- Add functionality for a reporting i.e. a log file.
