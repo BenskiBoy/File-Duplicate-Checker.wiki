@@ -1,1 +1,1 @@
-- Add functionality for a reporting i.e. a log file.
+- Add functionality for reporting i.e. a log file.
